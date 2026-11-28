@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figure Composer — 科研图片组图与出版级矢量标注工具</title>
+  <meta name="description" content="Figure Composer 是一款专为科研论文配图设计的原生桌面组图与矢量标注软件：弹性网格排版、统一标尺比例校准与独立纠偏、智能主体抠图、纯矢量 LaTeX 公式与 6 格式出版级导出。" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Glass Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Figure Composer Logo" class="brand-logo" />
+        <span class="brand-name">Figure Composer</span>
+        <span class="version-pill" id="nav-version">v1.0.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#highlights" data-i18n="nav.features">核心亮点</a>
+        <a href="#features" data-i18n="nav.capabilities">完整功能</a>
+        <a href="#scenarios" data-i18n="nav.scenarios">科研场景</a>
+        <a href="#download" data-i18n="nav.download">下载安装</a>
+        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn-lang" id="btn-lang" title="Switch Language">EN</button>
+        <a href="https://github.com/hihaoer/FigureComposer/releases" target="_blank" rel="noopener" class="btn btn-primary btn-sm" id="nav-download-btn" data-i18n="nav.download_cta">立即下载</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badges">
+          <span class="badge badge-blue" id="hero-version-badge">最新版本 v1.0.0</span>
+          <span class="badge badge-emerald" data-i18n="hero.badge_offline">100% 本地离线 · 原图零上传</span>
+          <span class="badge badge-slate" data-i18n="hero.badge_portable">Windows 64-bit 绿色免安装</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n="hero.title">
+          让科研论文配图排版、<br />统一标尺与矢量标注 <span class="gradient-text">一步到位</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          专为生物医学、材料电镜与工程仿真打造的桌面级科研组图工作台。从多角度实拍样品的统一标尺比例校准与智能白底抠图，到弹性嵌套网格、LaTeX 矢量公式与 600 DPI 无损出版导出，告别反复在 Photoshop、PPT 与 Illustrator 之间来回切换。
+        </p>
+
+        <div class="hero-cta">
+          <a href="https://github.com/hihaoer/FigureComposer/releases" target="_blank" rel="noopener" class="btn btn-primary btn-lg" id="hero-download-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span id="hero-download-label" data-i18n="hero.cta_primary">免费下载 Windows 版 (v1.0.0)</span>
+          </a>
+          <a href="https://github.com/hihaoer/FigureComposer/releases" target="_blank" rel="noopener" class="btn btn-outline btn-lg" data-i18n="hero.cta_releases">
+            查看 GitHub Releases 历史版本
+          </a>
+        </div>
+        <p class="hero-meta" id="hero-release-meta" data-i18n="hero.meta">
+          支持 Windows 10 / 11 (64-bit) · 单文件独立 EXE (~49 MB) · 无需安装 Python 或其他运行库
+        </p>
+
+        <!-- Real App Window Frame -->
+        <div class="hero-shot-wrap">
+          <div class="window-chrome">
+            <span class="dot dot-r"></span>
+            <span class="dot dot-y"></span>
+            <span class="dot dot-g"></span>
+            <span class="chrome-title">Figure Composer v1.0.0 — 科研图片组图与矢量标注工作台</span>
+          </div>
+          <img src="assets/hero_workspace.png" alt="Figure Composer 主工作台界面预览" class="hero-shot zoomable" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Feature Spotlights -->
+    <section class="section section-alt" id="highlights">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="spot.eyebrow">核心工作流演示</span>
+          <h2 class="section-title" data-i18n="spot.title">三大科研高频痛点，原生一体化解决</h2>
+          <p class="section-desc" data-i18n="spot.desc">点击下方标签切换真实软件界面截图（点击图片可全屏放大查看细节）</p>
+        </div>
+
+        <div class="spotlight-tabs" role="tablist">
+          <button class="spot-tab active" data-target="panel-layout" data-i18n="spot.tab1">1. 弹性网格与矢量标注</button>
+          <button class="spot-tab" data-target="panel-scale" data-i18n="spot.tab2">2. 统一标尺校准与独立纠偏</button>
+          <button class="spot-tab" data-target="panel-cutout" data-i18n="spot.tab3">3. 智能主体抠图与换底</button>
+        </div>
+
+        <div class="spotlight-stage">
+          <!-- Panel 1 -->
+          <div class="spot-panel active" id="panel-layout">
+            <div class="spot-text">
+              <h3 data-i18n="spot.p1_title">弹性嵌套网格 + 100% 原始像素等比裁切</h3>
+              <p data-i18n="spot.p1_desc">
+                支持类 Excel 拖拽多选合并、任意层级嵌套等分拆分、单格独立尺寸微调与全图统一缩放比例锁定；内置独立图内/图外自动编号、双字体混排与零依赖纯矢量 Markdown LaTeX 数学公式。
+              </p>
+              <ul class="check-list">
+                <li data-i18n="spot.p1_li1">尺寸在 px / mm 间按 600 DPI 实时无损换算，标尺跨格严格一致</li>
+                <li data-i18n="spot.p1_li2">内置直尺（cm/mm/μm/nm）、云图 Colorbar（Jet/Turbo/Viridis）与高清局部放大框</li>
+                <li data-i18n="spot.p1_li3">PPT 风格图形布尔运算、逐锚点局部平滑曲线与 6 格式出版级导出</li>
+              </ul>
+            </div>
+            <div class="spot-media">
+              <img src="assets/hero_workspace.png" alt="弹性网格排版与科研标注工作台" class="zoomable" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Panel 2 -->
+          <div class="spot-panel" id="panel-scale">
+            <div class="spot-text">
+              <h3 data-i18n="spot.p2_title">多张照片统一物理标尺比例 + 独立 2 点旋转纠偏</h3>
+              <p data-i18n="spot.p2_desc">
+                手机在不同高度拍摄的小鼠结肠、心脏对比照，或不同倍率的扫描电镜（SEM/TEM）图像，只需点选直尺起终点 A→B（支持 nm / μm / mm / cm），即可全自动统一为相同的像素/物理长度比例。
+              </p>
+              <ul class="check-list">
+                <li data-i18n="spot.p2_li1">独立 2 点纠偏参考线（纠偏 1→2）与直尺 A→B 完全解耦，沿样品主轴一键竖直/水平旋正</li>
+                <li data-i18n="spot.p2_li2">无损原图与测量数据持久化保存进 .fcproj，重开完整保留状态、随时取消还原或一键切换基准图全局重算</li>
+                <li data-i18n="spot.p2_li3">删除基准图支持下拉自由改选新基准并全自动换算全部已校准图片</li>
+              </ul>
+            </div>
+            <div class="spot-media">
+              <img src="assets/feature_scale_calibrate.png" alt="统一标尺比例校准与独立纠偏界面" class="zoomable" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Panel 3 -->
+          <div class="spot-panel" id="panel-cutout">
+            <div class="spot-text">
+              <h3 data-i18n="spot.p3_title">专为实验样品优化的智能主体抠图与背景填充</h3>
+              <p data-i18n="spot.p3_desc">
+                内置结肠/灰白盘精细物理模型与通用彩色垫板器官模型，支持矩形/多边形框选排除斜向标尺与杂物干扰，自动剥离侧缘与底端冷蓝灰投影，一键生成光滑无锯齿的纯白或透明底图。
+              </p>
+              <ul class="check-list">
+                <li data-i18n="spot.p3_li1">Taubin 保体积有机平滑轮廓 + 防自交贝塞尔样条，彻底杜绝毛刺与交叉回路</li>
+                <li data-i18n="spot.p3_li2">支持 2000% 局部放大增删锚点、滑动路径切边/补边（无需闭合）与选区比例外扩/内缩</li>
+                <li data-i18n="spot.p3_li3">非破坏性无损保存，支持按模板批量导出单元格视图图片（自动跟随 px/mm 单位）</li>
+              </ul>
+            </div>
+            <div class="spot-media">
+              <img src="assets/feature_smart_cutout.png" alt="智能主体抠图与背景填充工作台" class="zoomable" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Card Full Feature Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="feat.eyebrow">全链路科研排版能力</span>
+          <h2 class="section-title" data-i18n="feat.title">为论文发表的每一个细节打磨</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="feat-card">
+            <div class="feat-icon icon-blue">⊞</div>
+            <h3 data-i18n="feat.c1_t">弹性科研网格与递归嵌套</h3>
+            <p data-i18n="feat.c1_d">任意增删行列、跨行列合并与无限层级嵌套等分拆分，支持子格 0 间距、同级比例联动缩放、逐行逐列独立间距与四边边距。</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon icon-emerald">📏</div>
+            <h3 data-i18n="feat.c2_t">统一标尺校准（宏观 &amp; SEM 纳米）</h3>
+            <p data-i18n="feat.c2_d">支持 nm / μm / mm / cm 全单位与 16-bit TIFF 显微图自动对比度拉伸；无损保存原图测量数据，一键切换基准图全局重算。</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon icon-purple">✂</div>
+            <h3 data-i18n="feat.c3_t">智能主体抠图与白底换色</h3>
+            <p data-i18n="feat.c3_d">矩形/多边形框选识别、画笔涂抹原子撤销、滑动路径切边/补边、选区按比例外扩及 20× 锚点精修，还支持外接 AI 分割模型。</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon icon-amber">∑</div>
+            <h3 data-i18n="feat.c4_t">独立图内/图外编号 &amp; LaTeX 公式</h3>
+            <p data-i18n="feat.c4_d">图内与图外自动编号完全解耦、支持排除单格自动重排；自由文本与图内/图外标注均原生支持纯矢量 LaTeX 公式与 7 大类公式示例库。</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon icon-cyan">🔍</div>
+            <h3 data-i18n="feat.c5_t">比例尺、云图 Colorbar 与高清放大镜</h3>
+            <p data-i18n="feat.c5_d">像素标定比例尺、可定制刻度直尺、7 套科研配色云图色阶与矩形/圆形/椭圆局部高清放大框，并支持 PPT 风格图形布尔运算。</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-icon icon-rose">📤</div>
+            <h3 data-i18n="feat.c6_t">6 格式出版导出 &amp; 本地 MCP AI</h3>
+            <p data-i18n="feat.c6_d">单文件 .fcproj 打包原图便于二次修改；导出 PNG / LZW TIFF / JPEG / BMP / 可编辑 SVG / 原生矢量 PDF，并内置本地 MCP AI 服务。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Scenarios -->
+    <section class="section section-alt" id="scenarios">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="scn.eyebrow">典型应用场景</span>
+          <h2 class="section-title" data-i18n="scn.title">适配多学科实验图像排版需求</h2>
+        </div>
+
+        <div class="scenario-grid">
+          <div class="scenario-card">
+            <span class="scn-tag">生物医学</span>
+            <h3 data-i18n="scn.s1_t">动物组织 / 器官宏观对比</h3>
+            <p data-i18n="scn.s1_d">小鼠结肠、肿瘤、心脏等手机实拍对比图：先统一物理标尺并沿器官主轴旋正，再一键抠图换纯白底，组图排版严丝合缝。</p>
+          </div>
+          <div class="scenario-card">
+            <span class="scn-tag">材料表征</span>
+            <h3 data-i18n="scn.s2_t">SEM / TEM 扫描电镜多图拼接</h3>
+            <p data-i18n="scn.s2_d">原生支持 nm / μm 纳米级比例校准、100% 原图裁切不失真、像素标定比例尺与圆形/矩形高清局部放大对比框。</p>
+          </div>
+          <div class="scenario-card">
+            <span class="scn-tag">显微成像</span>
+            <h3 data-i18n="scn.s3_t">16-bit 荧光显微多通道组图</h3>
+            <p data-i18n="scn.s3_d">原生直读 16-bit TIFF 并提供 0.1%–99.9% 自动对比度拉伸，配合中英双字体与自动编号，快速产出高分辨率荧光拼接图。</p>
+          </div>
+          <div class="scenario-card">
+            <span class="scn-tag">数值仿真</span>
+            <h3 data-i18n="scn.s4_t">有限元 / CFD 云图与公式标注</h3>
+            <p data-i18n="scn.s4_d">内置 Jet / Turbo / Viridis / Plasma 等标准色阶 Colorbar 与纯矢量 LaTeX 公式，导出 SVG 后在 Illustrator 中所有元素均可二次编辑。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Privacy Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="trust-banner">
+          <div class="trust-item">
+            <strong>🔒 100% 本地离线运行</strong>
+            <span data-i18n="trust.t1">所有实验原图与 .fcproj 工程仅在您本机处理，不上传云端服务器，严守科研数据隐私。</span>
+          </div>
+          <div class="trust-item">
+            <strong>⚡ 绿色免安装单文件</strong>
+            <span data-i18n="trust.t2">无需配置 Python 环境或额外依赖，下载单个 EXE 双击即用，不写脏注册表。</span>
+          </div>
+          <div class="trust-item">
+            <strong>🔄 内置一键检查更新</strong>
+            <span data-i18n="trust.t3">软件顶部「帮助 → 检查更新」或「关于」窗口支持一键检测 GitHub Releases 新版本。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section section-download" id="download">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-info">
+            <span class="eyebrow" data-i18n="dl.eyebrow">立即开始使用</span>
+            <h2 data-i18n="dl.title">下载 Figure Composer Windows 版</h2>
+            <p data-i18n="dl.desc">
+              当前通过 GitHub Releases 免费分发 Windows 64-bit 独立可执行程序（软件暂不开源，免费供个人及学术科研使用）。
+            </p>
+            <div class="dl-meta-grid">
+              <div><span class="meta-k" data-i18n="dl.k_ver">最新版本</span><strong id="dl-version">v1.0.0</strong></div>
+              <div><span class="meta-k" data-i18n="dl.k_sys">运行平台</span><strong>Windows 10 / 11 (64-bit)</strong></div>
+              <div><span class="meta-k" data-i18n="dl.k_size">安装包体积</span><strong id="dl-size">~49 MB (免安装单文件)</strong></div>
+              <div><span class="meta-k" data-i18n="dl.k_date">更新日期</span><strong id="dl-date">2026-11-28</strong></div>
+            </div>
+            <div class="dl-actions">
+              <a href="https://github.com/hihaoer/FigureComposer/releases" target="_blank" rel="noopener" class="btn btn-primary btn-lg" id="dl-primary-btn" data-i18n="dl.btn_primary">
+                前往 GitHub Releases 下载
+              </a>
+              <a href="https://github.com/hihaoer/FigureComposer" target="_blank" rel="noopener" class="btn btn-outline btn-lg" data-i18n="dl.btn_repo">
+                访问发布仓库 / 提交建议
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title" data-i18n="faq.title">常见问题解答</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">Windows 首次运行提示“Windows 已保护你的电脑 (SmartScreen)”怎么办？</summary>
+            <p data-i18n="faq.a1">由于独立个人开发者软件暂未购买商业代码签名证书，Windows SmartScreen 可能会弹出常规拦截提示。请确认下载自官方 GitHub Releases（<code>github.com/hihaoer/FigureComposer/releases</code>），点击「更多信息」→「仍要运行」即可正常启动。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">这个软件开源吗？可以免费用于学术论文吗？</summary>
+            <p data-i18n="faq.a2">本软件目前暂不开源，但免费提供给科研人员、高校师生及个人用户下载使用。您使用 Figure Composer 排版导出的所有论文插图版权完全归您所有，无任何水印或分辨率限制。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">如何获取后续新版本更新？</summary>
+            <p data-i18n="faq.a3">在软件内点击顶部菜单「帮助 → 检查更新...」或在「关于 Figure Composer」窗口点击「检查更新」，即可自动检测 GitHub Releases 最新版本并直达下载页。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">遇到 Bug 或有新功能建议如何反馈？</summary>
+            <p data-i18n="faq.a4">欢迎在 <a href="https://github.com/hihaoer/FigureComposer/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交反馈，或发送邮件至 <a href="mailto:zhanghaocq@foxmail.com">zhanghaocq@foxmail.com</a>。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo" width="24" height="24" />
+        <span><strong>Figure Composer</strong> · Developed by zhanghao</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/hihaoer/FigureComposer/releases" target="_blank" rel="noopener">GitHub Releases</a>
+        <a href="https://github.com/hihaoer/FigureComposer/issues" target="_blank" rel="noopener">Issues 反馈</a>
+        <a href="mailto:zhanghaocq@foxmail.com">zhanghaocq@foxmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox for Screenshots -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
